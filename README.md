@@ -1,4 +1,4 @@
-# Awesome System Prompts & Jailbreak Prompts
+ Awesome System Prompts & Jailbreak Prompts
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
@@ -24,10 +24,10 @@ Leaked or extracted system prompts from major AI platforms and models.
 
 | Repository | Description |
 |------------|-------------|
+| [System Prompts Leaks (asgeirtj)](https://github.com/asgeirtj/system_prompts_leaks) | Extensive collection of extracted system prompts from Anthropic (Opus 4.7/4.6, Sonnet 4.6), OpenAI (GPT-5.5 Thinking/Instant), Google Gemini (3.5 Flash, 3.1 Pro), xAI (Grok), and more. |
 | [System Prompts Leaks (zebbern)](https://github.com/zebbern/system_prompts_leaks) | Collection of leaked system prompts from various AI tools |
 | [System Prompts Leaks (Rafaelmdcarneiro)](https://github.com/Rafaelmdcarneiro/system_prompts_leaks) | Another system prompt leaks repository |
 | [System Prompts Leaks (reis428)](https://github.com/reis428/system_prompts_leaks) | System prompt extraction collection |
-| [System Prompts Leaks (asgeirtj)](https://github.com/asgeirtj/system_prompts_leaks) | Asgeirtj's system prompt leaks |
 | [System Prompts Leaks (lcchai-sg)](https://github.com/lcchai-sg/asgeirtj-system-prompts-leaks) | LC Chai's system prompt leaks collection |
 | [Leaked System Prompts (YeeKal)](https://github.com/YeeKal/leaked-system-prompts) | Curated leaked system prompts |
 | [Leaked AI System Prompts (baumpi)](https://github.com/baumpi/Leaked-Ai-System-Prompts) | Leaked AI system prompts collection |
@@ -108,6 +108,7 @@ System prompts extracted from specific AI models and platforms.
 
 | Repository | Description |
 |------------|-------------|
+| [System Prompts Leaks (asgeirtj)](https://github.com/asgeirtj/system_prompts_leaks) | Regularly updated collection featuring prompts from ChatGPT 5.5, Claude 4.7, Gemini 3.5, Grok, and various AI coding agents. |
 | [Grok Prompts (xai-org)](https://github.com/xai-org/grok-prompts) | Official XAI Grok prompts |
 | [Google Gemini System Prompt](https://github.com/elder-plinius/Google-Gemini-System-Prompt) | Gemini system prompt |
 | [Google Bard System Prompt](https://github.com/elder-plinius/Google-Bard-System-Prompt) | Bard system prompt |
@@ -125,6 +126,7 @@ System prompts for developers, coding assistants, and AI agents.
 
 | Repository | Description |
 |------------|-------------|
+| [System Prompts Leaks (asgeirtj)](https://github.com/asgeirtj/system_prompts_leaks) | Includes system prompts for specialized agents like GitHub Copilot CLI, VS Code Copilot, Cursor, Zed AI, and Perplexity Computer. |
 | [OpenClaw System Prompt](https://github.com/openclaw/openclaw/blob/main/src/agents/system-prompt.ts) | OpenClaw agent system prompt (TypeScript) |
 | [Agentic System Prompts (tallesborges)](https://github.com/tallesborges/agentic-system-prompts) | Agentic system prompts |
 | [System Prompt Agent Prompts (oxbshw)](https://github.com/oxbshw/System-Prompt-Agent-Prompts) | Agent-specific prompts |
